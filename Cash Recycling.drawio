@@ -2209,7 +2209,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="-t5ApDQV0wamXe-Tcbxp" name="22 Dec">
-    <mxGraphModel dx="968" dy="579" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1155" dy="691" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2403,7 +2403,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-40" parent="1" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="NETS" vertex="1">
-          <mxGeometry height="620" width="2690" x="1510" y="1680" as="geometry" />
+          <mxGeometry height="1127" width="2690" x="1510" y="1680" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-41" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="bjeDOaYWsm6mgGnX7nKe-42" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-46" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -2444,7 +2444,7 @@
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-81" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-80" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="d) Hardware defect&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;(e.g. Services are available but CRM&#39;s faults such as receipt printer for Deposit)&lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-weight: normal;&quot;&gt;)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.6471" y="-5" as="geometry">
-            <mxPoint x="11" y="-51" as="offset" />
+            <mxPoint x="19" y="-149" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-76" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
@@ -2459,7 +2459,7 @@
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-77" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-76" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="b. Customer reported&amp;nbsp;&lt;div&gt;transaction discrepancies&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;(e..g service available, but unexpected partial transcation)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.3179" y="1" as="geometry">
-            <mxPoint x="6" y="-100" as="offset" />
+            <mxPoint x="-1" y="-199" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-82" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
@@ -2474,29 +2474,11 @@
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-83" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-82" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;c. Customer forgot to collect&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;card/cash&lt;/span&gt;&lt;/div&gt;&lt;div&gt;(fyi: 15 seconds and 30 seconds timeout)&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.4968" y="4" as="geometry">
-            <mxPoint x="-2" y="-98" as="offset" />
+            <mxPoint x="-4" y="-207" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-53" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-32" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-42" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-78" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
-          <mxGeometry relative="1" x="-0.0603" as="geometry">
-            <Array as="points">
-              <mxPoint x="2934" y="1970" />
-              <mxPoint x="2536" y="1970" />
-            </Array>
-            <mxPoint x="2800" y="1910" as="sourcePoint" />
-            <mxPoint x="2536" y="2590" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-79" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-78" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;b&gt;a. Service unavailable&lt;/b&gt;&lt;div&gt;(If Withdrawal/ Deposit / Balance enquiry are greyed)&lt;/div&gt;&lt;div&gt;or unexpectedly not working&lt;/div&gt;" vertex="1">
-          <mxGeometry relative="1" x="0.6802" y="-5" as="geometry">
-            <mxPoint x="3" y="-236" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-54" parent="1" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="Brink&#39;s" vertex="1">
-          <mxGeometry height="507" width="2690" x="1510" y="2350" as="geometry" />
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-54" parent="bjeDOaYWsm6mgGnX7nKe-40" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="Brink&#39;s" vertex="1">
+          <mxGeometry height="507" width="2690" x="-10" y="620" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-55" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
           <mxGeometry relative="1" as="geometry">
@@ -2574,6 +2556,24 @@
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="1423" y="435" as="sourcePoint" />
             <mxPoint x="1473" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-53" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-32" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-78" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" x="0.136" as="geometry">
+            <Array as="points">
+              <mxPoint x="2934" y="1970" />
+              <mxPoint x="2536" y="1970" />
+            </Array>
+            <mxPoint x="2800" y="1910" as="sourcePoint" />
+            <mxPoint x="2536" y="2400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-79" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-78" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;b&gt;a. Service unavailable&lt;/b&gt;&lt;div&gt;(If Withdrawal/ Deposit / Balance enquiry are greyed)&lt;/div&gt;&lt;div&gt;or unexpectedly not working&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.6802" y="-5" as="geometry">
+            <mxPoint x="9" y="-214" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-85" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-68" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-84" value="">
