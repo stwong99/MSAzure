@@ -2209,7 +2209,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="-t5ApDQV0wamXe-Tcbxp" name="22 Dec">
-    <mxGraphModel dx="1433" dy="857" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1488" dy="890" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2306,7 +2306,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-27" parent="bjeDOaYWsm6mgGnX7nKe-23" style="whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;Issuing bank:&lt;/b&gt;&lt;div&gt;1. Authenticate/Record Customer &amp;amp; Transaction&amp;nbsp;&lt;/div&gt;&lt;div&gt;2. Record issue description&lt;/div&gt;&lt;div&gt;3. Indicate Issue Type:&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;a) Service unavailable / down&lt;/b&gt;&lt;/div&gt;&lt;div&gt;(e.g. One of more option is &#39;Out of service&#39; due to&amp;nbsp;&lt;/div&gt;&lt;div&gt;card jam or out of cash)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;b) Customer reported transaction discrepances&lt;/b&gt;&lt;/div&gt;&lt;div&gt;(e.g. Services are available, but unexpected partial transaction like cash jammed in CRM)&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;c) Customer f&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;orgot to collect Card/Cash&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;d) &lt;span style=&quot;background-color: transparent;&quot;&gt;Hardware Defect&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(e.g. Services are available but CRM&#39;s faults such as receipt printer for Deposit&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;s)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;div&gt;+Bank reported Cash Reconciliation Discrepancy&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="310" width="310" x="580" y="90" as="geometry" />
+          <mxGeometry height="310" width="310" x="610" y="90" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-28" parent="bjeDOaYWsm6mgGnX7nKe-23" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;align=center;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;div&gt;&amp;nbsp;Can it be resolved at bank level?)&lt;/div&gt;" vertex="1">
           <mxGeometry height="90" width="130" x="1120" y="200" as="geometry" />
@@ -2339,7 +2339,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-35" parent="bjeDOaYWsm6mgGnX7nKe-23" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;align=center;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;if Issue Type = &#39;b&#39;&amp;nbsp;&lt;/b&gt;" vertex="1">
-          <mxGeometry height="90" width="130" x="930" y="200" as="geometry" />
+          <mxGeometry height="90" width="130" x="950" y="200" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-36" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-23" source="bjeDOaYWsm6mgGnX7nKe-27" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-35" value="">
           <mxGeometry relative="1" as="geometry">
@@ -2348,21 +2348,21 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-37" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-23" source="bjeDOaYWsm6mgGnX7nKe-35" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="bjeDOaYWsm6mgGnX7nKe-32" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="0.0909" as="geometry">
             <Array as="points">
-              <mxPoint x="995" y="400" />
+              <mxPoint x="1015" y="400" />
             </Array>
-            <mxPoint x="860" y="340" as="sourcePoint" />
-            <mxPoint x="910" y="290" as="targetPoint" />
+            <mxPoint x="880" y="340" as="sourcePoint" />
+            <mxPoint x="1145" y="400" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-38" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
-          <mxGeometry relative="1" x="-0.4325" as="geometry">
+          <mxGeometry relative="1" x="-0.3818" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-39" parent="bjeDOaYWsm6mgGnX7nKe-23" style="whiteSpace=wrap;html=1;" value="Customer calls issuing bank" vertex="1">
-          <mxGeometry height="60" width="120" x="410" y="220" as="geometry" />
+          <mxGeometry height="60" width="120" x="460" y="220" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-84" parent="bjeDOaYWsm6mgGnX7nKe-23" style="whiteSpace=wrap;html=1;" value="Your transaction is recorded" vertex="1">
           <mxGeometry height="60" width="120" x="1026" y="1577" as="geometry" />
@@ -2381,10 +2381,10 @@
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-89" parent="bjeDOaYWsm6mgGnX7nKe-23" style="whiteSpace=wrap;html=1;" value="We will contact your Bank" vertex="1">
           <mxGeometry height="60" width="120" x="1030" y="1723" as="geometry" />
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-50" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-19" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="bjeDOaYWsm6mgGnX7nKe-39" value="">
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-50" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-19" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="bjeDOaYWsm6mgGnX7nKe-39" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="1880" y="1290" />
+              <mxPoint x="1930" y="1410" />
             </Array>
             <mxPoint x="1920" y="1180" as="sourcePoint" />
             <mxPoint x="1970" y="1130" as="targetPoint" />
