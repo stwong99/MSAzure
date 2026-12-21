@@ -1835,7 +1835,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="FFoDq9cElNI7GLWKNC2I" name="dispute">
-    <mxGraphModel dx="2092" dy="2492" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1173" dy="1880" grid="0" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1918,26 +1918,23 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-3" parent="1" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="Issuing bank" vertex="1">
-          <mxGeometry height="470" width="2690" x="1050" y="360" as="geometry" />
+          <mxGeometry height="610" width="2690" x="1050" y="360" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-22" edge="1" parent="VyWi9muNj85kvXle5vNr-3" source="VyWi9muNj85kvXle5vNr-11" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-21" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-11" parent="VyWi9muNj85kvXle5vNr-3" style="whiteSpace=wrap;html=1;" value="Customer calls issuing bank" vertex="1">
-          <mxGeometry height="60" width="120" x="470" y="210" as="geometry" />
-        </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-26" edge="1" parent="VyWi9muNj85kvXle5vNr-3" source="VyWi9muNj85kvXle5vNr-21" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-25" value="">
+        <mxCell id="VyWi9muNj85kvXle5vNr-26" edge="1" parent="VyWi9muNj85kvXle5vNr-3" source="VyWi9muNj85kvXle5vNr-88" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-25" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-82" connectable="0" parent="VyWi9muNj85kvXle5vNr-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Text" vertex="1">
-          <mxGeometry relative="1" x="-0.3582" as="geometry">
+        <mxCell id="VyWi9muNj85kvXle5vNr-92" connectable="0" parent="VyWi9muNj85kvXle5vNr-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.1678" y="2" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-21" parent="VyWi9muNj85kvXle5vNr-3" style="whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;Issuing bank:&lt;/b&gt;&lt;div&gt;1. Authenticate/Record Customer &amp;amp; Transaction&amp;nbsp;&lt;/div&gt;&lt;div&gt;2. Record issue description&lt;/div&gt;&lt;div&gt;3. Indicate Issue Type:&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;a) Service unavailable / outage&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;(e.g. Customer reported transaction discrepancies)&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;b) Customer f&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;orgot Card/ Cash&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;c)&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Hardware Defect&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(e.g. Card/Cash jammed in CRM or CRM&#39;s faults)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;div&gt;+Bank reported Cash Reconciliation Discrepancy&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="200" width="310" x="680" y="140" as="geometry" />
+        <mxCell id="VyWi9muNj85kvXle5vNr-21" parent="VyWi9muNj85kvXle5vNr-3" style="whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;Issuing bank:&lt;/b&gt;&lt;div&gt;1. Authenticate/Record Customer &amp;amp; Transaction&amp;nbsp;&lt;/div&gt;&lt;div&gt;2. Record issue description&lt;/div&gt;&lt;div&gt;3. Indicate Issue Type:&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;a) Service unavailable / down&lt;/b&gt;&lt;/div&gt;&lt;div&gt;(e.g. One of more option is &#39;Out of service&#39; due to&amp;nbsp;&lt;/div&gt;&lt;div&gt;card jam or out of cash)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;b) Customer reported transaction discrepances&lt;/b&gt;&lt;/div&gt;&lt;div&gt;(e.g. Services are available, but unexpected partial transaction like cash jammed in CRM)&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;c) Customer f&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;orgot to collect Card/Cash&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;d) &lt;span style=&quot;background-color: transparent;&quot;&gt;Hardware Defect&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(e.g. Services are available but CRM&#39;s faults such as receipt printer for Deposit&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;s)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;div&gt;+Bank reported Cash Reconciliation Discrepancy&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="310" x="580" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-25" parent="VyWi9muNj85kvXle5vNr-3" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;align=center;fillColor=#fff2cc;strokeColor=#d6b656;" value="Can it be resolved at bank level?" vertex="1">
+        <mxCell id="VyWi9muNj85kvXle5vNr-25" parent="VyWi9muNj85kvXle5vNr-3" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;align=center;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;div&gt;&amp;nbsp;Can it be resolved at bank level?)&lt;/div&gt;" vertex="1">
           <mxGeometry height="90" width="130" x="1120" y="200" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-40" parent="VyWi9muNj85kvXle5vNr-3" style="rounded=0;whiteSpace=wrap;html=1;" value="Communicate with customer and close the case&lt;div&gt;(i.e. bank existing cust service SOP)&lt;/div&gt;" vertex="1">
@@ -1967,14 +1964,34 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-88" parent="VyWi9muNj85kvXle5vNr-3" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;align=center;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;if Issue Type = &#39;b&#39;&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="130" x="930" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-89" edge="1" parent="VyWi9muNj85kvXle5vNr-3" source="VyWi9muNj85kvXle5vNr-21" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-88" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2040" y="611" as="sourcePoint" />
+            <mxPoint x="2173" y="607" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-90" edge="1" parent="VyWi9muNj85kvXle5vNr-3" source="VyWi9muNj85kvXle5vNr-88" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VyWi9muNj85kvXle5vNr-45" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="995" y="400" />
+            </Array>
+            <mxPoint x="860" y="340" as="sourcePoint" />
+            <mxPoint x="910" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-91" connectable="0" parent="VyWi9muNj85kvXle5vNr-90" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.4325" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-11" parent="VyWi9muNj85kvXle5vNr-3" style="whiteSpace=wrap;html=1;" value="Customer calls issuing bank" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="220" as="geometry" />
+        </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-6" parent="1" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="NETS" vertex="1">
-          <mxGeometry height="570" width="2690" x="1050" y="830" as="geometry" />
-        </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-39" edge="1" parent="VyWi9muNj85kvXle5vNr-6" source="VyWi9muNj85kvXle5vNr-20" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-38" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-20" parent="VyWi9muNj85kvXle5vNr-6" style="rounded=0;whiteSpace=wrap;html=1;" value="Customer calls NETS" vertex="1">
-          <mxGeometry height="60" width="120" x="470" y="180" as="geometry" />
+          <mxGeometry height="600" width="2690" x="1050" y="971" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-7" parent="VyWi9muNj85kvXle5vNr-6" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
           <mxGeometry height="30" width="30" x="1750" y="90" as="geometry" />
@@ -1983,22 +2000,28 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-36" parent="VyWi9muNj85kvXle5vNr-6" style="whiteSpace=wrap;html=1;verticalAlign=top;" value="NETS (operation@nets.com.sg receive an Email from DBS/OCBC/UOB" vertex="1">
-          <mxGeometry height="60" width="190" x="1090" y="50" as="geometry" />
+          <mxGeometry height="60" width="190" x="1090" y="40" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-43" edge="1" parent="VyWi9muNj85kvXle5vNr-6" source="VyWi9muNj85kvXle5vNr-38" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-42" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-38" parent="VyWi9muNj85kvXle5vNr-6" style="whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;NETS:&lt;/b&gt;&lt;div&gt;&lt;strike&gt;1. Authenticate/Record Customer &amp;amp; Transaction&amp;nbsp;&lt;/strike&gt;&lt;/div&gt;&lt;div&gt;2. Record issue description&lt;/div&gt;&lt;div&gt;3. Indicate Issue Type:&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;a) Service unavailable / down&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;(e.g. One of more option is &#39;Out of service&#39; due to&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;card jam or out of cash)&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;b) Customer reported transaction discrepances&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;(e.g. Services are available, but unexpected partial transaction like cash jammed in CRM)&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;c) Customer f&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;orgot to collect Card/Cash&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;c)&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Hardware Defect&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(e.g. Services are available but CRM&#39;s faults such as receipt printer for Deposit)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;div&gt;+Bank reported Cash Reconciliation Discrepancy&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="295" width="310" x="680" y="62.5" as="geometry" />
+        <mxCell id="VyWi9muNj85kvXle5vNr-38" parent="VyWi9muNj85kvXle5vNr-6" style="whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;NETS:&lt;/b&gt;&lt;div&gt;&lt;strike&gt;1. Authenticate/Record Customer &amp;amp; Transaction&amp;nbsp;&lt;/strike&gt;&lt;/div&gt;&lt;div&gt;2. Record issue description&lt;/div&gt;&lt;div&gt;3. Indicate Issue Type:&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;a) Service unavailable / down&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;(e.g. One of more option is &#39;Out of service&#39; due to&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;card jam or out of cash)&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;b) Customer reported transaction discrepances&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;(e.g. Services are available, but unexpected partial transaction like cash jammed in CRM)&lt;b&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;c) Customer f&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;orgot to collect Card/Cash&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;d)&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Hardware Defect&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(e.g. Services are available but CRM&#39;s faults such as receipt printer for Deposit)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;div&gt;+Bank reported Cash Reconciliation Discrepancy&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="295" width="310" x="672" y="20" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-53" edge="1" parent="VyWi9muNj85kvXle5vNr-6" source="VyWi9muNj85kvXle5vNr-42" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-52" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-42" parent="VyWi9muNj85kvXle5vNr-6" style="whiteSpace=wrap;html=1;align=center;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="NETS issue Ticket in portal" vertex="1">
-          <mxGeometry height="60" width="120" x="1125" y="180" as="geometry" />
+          <mxGeometry height="60" width="120" x="1127" y="127" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-52" parent="VyWi9muNj85kvXle5vNr-6" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Issue Type?&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="80" x="1385" y="170" as="geometry" />
+          <mxGeometry height="80" width="80" x="1385" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-20" parent="VyWi9muNj85kvXle5vNr-6" style="rounded=0;whiteSpace=wrap;html=1;" value="Customer calls NETS" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-39" edge="1" parent="VyWi9muNj85kvXle5vNr-6" source="VyWi9muNj85kvXle5vNr-20" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-38" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-18" edge="1" parent="1" source="VyWi9muNj85kvXle5vNr-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="VyWi9muNj85kvXle5vNr-11" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -2025,7 +2048,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-56" parent="1" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="Brink&#39;s" vertex="1">
-          <mxGeometry height="480" width="2690" x="1050" y="1400" as="geometry" />
+          <mxGeometry height="507" width="2690" x="1050" y="1581" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-57" edge="1" parent="VyWi9muNj85kvXle5vNr-56" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-63" value="">
           <mxGeometry relative="1" as="geometry">
@@ -2069,11 +2092,41 @@
         <mxCell id="VyWi9muNj85kvXle5vNr-79" parent="VyWi9muNj85kvXle5vNr-56" style="rounded=0;whiteSpace=wrap;html=1;" value="Proceed to verify the retained cards handling" vertex="1">
           <mxGeometry height="60" width="120" x="1690" y="145" as="geometry" />
         </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-98" edge="1" parent="VyWi9muNj85kvXle5vNr-56" source="VyWi9muNj85kvXle5vNr-83" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-95" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-83" parent="VyWi9muNj85kvXle5vNr-56" style="whiteSpace=wrap;html=1;" value="&lt;span style=&quot;text-wrap-mode: nowrap;&quot;&gt;Proceed with retained&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-wrap-mode: nowrap;&quot;&gt;card / cash handling&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="1468" y="145" as="geometry" />
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-86" parent="VyWi9muNj85kvXle5vNr-56" style="whiteSpace=wrap;html=1;" value="Brink&#39;s to dispatch FLM and resolve within 4 hours" vertex="1">
           <mxGeometry height="60" width="120" x="970" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-47" parent="VyWi9muNj85kvXle5vNr-56" style="whiteSpace=wrap;html=1;" value="NETS can access EJ and review ticket status to trace" vertex="1">
+          <mxGeometry height="60" width="120" x="1225" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-97" edge="1" parent="VyWi9muNj85kvXle5vNr-56" source="VyWi9muNj85kvXle5vNr-94" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-96" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-94" parent="VyWi9muNj85kvXle5vNr-56" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="settlement report reflects the uncollected cash" vertex="1">
+          <mxGeometry height="80" width="147" x="1455" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-95" parent="VyWi9muNj85kvXle5vNr-56" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="1490" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-96" parent="VyWi9muNj85kvXle5vNr-56" style="whiteSpace=wrap;html=1;" value="refund /reversal in est. T+1" vertex="1">
+          <mxGeometry height="60" width="120" x="1663" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-99" parent="VyWi9muNj85kvXle5vNr-56" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="able verify the discrepancies&amp;nbsp;&lt;div&gt;(e..g host failure)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="107" width="156" x="1227" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-103" parent="VyWi9muNj85kvXle5vNr-56" style="whiteSpace=wrap;html=1;" value="Your Transaction is not recorded" vertex="1">
+          <mxGeometry height="60" width="120" x="1277" y="463" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-107" edge="1" parent="VyWi9muNj85kvXle5vNr-56" source="VyWi9muNj85kvXle5vNr-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.673;exitY=1.016;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.599;entryY=0.045;entryDx=0;entryDy=0;entryPerimeter=0;" target="VyWi9muNj85kvXle5vNr-103" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1423" y="435" as="sourcePoint" />
+            <mxPoint x="1473" y="385" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-55" edge="1" parent="1" source="VyWi9muNj85kvXle5vNr-52" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VyWi9muNj85kvXle5vNr-54" value="">
           <mxGeometry relative="1" as="geometry">
@@ -2117,15 +2170,6 @@
             <mxPoint x="5" y="-116" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-47" parent="1" style="whiteSpace=wrap;html=1;" value="NETS can access EJ and review ticket status to trace" vertex="1">
-          <mxGeometry height="60" width="120" x="2940" y="1030" as="geometry" />
-        </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-49" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="60" width="120" x="3180" y="1030" as="geometry" />
-        </mxCell>
-        <mxCell id="VyWi9muNj85kvXle5vNr-50" edge="1" parent="1" source="VyWi9muNj85kvXle5vNr-47" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-49" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="VyWi9muNj85kvXle5vNr-84" edge="1" parent="1" source="VyWi9muNj85kvXle5vNr-52" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VyWi9muNj85kvXle5vNr-83" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
@@ -2140,6 +2184,29 @@
           <mxGeometry relative="1" x="0.447" y="4" as="geometry">
             <mxPoint x="-4" y="-28" as="offset" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-49" parent="1" style="whiteSpace=wrap;html=1;" value="Your transaction is recorded" vertex="1">
+          <mxGeometry height="60" width="120" x="2076" y="2042" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-50" edge="1" parent="1" source="VyWi9muNj85kvXle5vNr-47" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-49" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-102" edge="1" parent="1" source="VyWi9muNj85kvXle5vNr-47" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="VyWi9muNj85kvXle5vNr-49" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-104" edge="1" parent="1" source="VyWi9muNj85kvXle5vNr-49" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VyWi9muNj85kvXle5vNr-105" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2473" y="2016" as="sourcePoint" />
+            <mxPoint x="2173.02" y="2148.51" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-106" connectable="0" parent="VyWi9muNj85kvXle5vNr-104" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="T+5" vertex="1">
+          <mxGeometry relative="1" x="-0.2645" y="-1" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VyWi9muNj85kvXle5vNr-105" parent="1" style="whiteSpace=wrap;html=1;" value="We will contact your Bank" vertex="1">
+          <mxGeometry height="60" width="120" x="2080" y="2188" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
