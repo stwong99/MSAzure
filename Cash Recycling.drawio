@@ -2209,7 +2209,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="-t5ApDQV0wamXe-Tcbxp" name="22 Dec">
-    <mxGraphModel dx="1018" dy="609" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1613" dy="965" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2265,22 +2265,22 @@
           <mxGeometry height="60" width="120" x="960" y="960" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-14" parent="1" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="Customer" vertex="1">
-          <mxGeometry height="330" width="2690" x="1510" y="830" as="geometry" />
+          <mxGeometry height="393" width="2690" x="1510" y="720" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-15" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-14" source="bjeDOaYWsm6mgGnX7nKe-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-18" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-16" parent="bjeDOaYWsm6mgGnX7nKe-14" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Actor" vertex="1">
-          <mxGeometry height="60" width="30" x="70" y="135" as="geometry" />
+          <mxGeometry height="60" width="30" x="230" y="151" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-17" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-14" source="bjeDOaYWsm6mgGnX7nKe-18" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-19" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-18" parent="bjeDOaYWsm6mgGnX7nKe-14" style="whiteSpace=wrap;html=1;verticalAlign=middle;" value="Cust. experience issues" vertex="1">
-          <mxGeometry height="60" width="120" x="175" y="135" as="geometry" />
+          <mxGeometry height="60" width="120" x="322" y="151" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-19" parent="bjeDOaYWsm6mgGnX7nKe-14" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="first point of contact?" vertex="1">
-          <mxGeometry height="80" width="80" x="340" y="125" as="geometry" />
+          <mxGeometry height="80" width="80" x="342" y="273" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-20" parent="bjeDOaYWsm6mgGnX7nKe-14" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
           <mxGeometry height="30" width="30" x="1170" y="80" as="geometry" />
@@ -2364,9 +2364,6 @@
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-39" parent="bjeDOaYWsm6mgGnX7nKe-23" style="whiteSpace=wrap;html=1;" value="Customer calls issuing bank" vertex="1">
           <mxGeometry height="60" width="120" x="460" y="220" as="geometry" />
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-89" parent="bjeDOaYWsm6mgGnX7nKe-23" style="whiteSpace=wrap;html=1;" value="We will contact your Bank" vertex="1">
-          <mxGeometry height="60" width="120" x="1030" y="1723" as="geometry" />
-        </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-50" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-19" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="bjeDOaYWsm6mgGnX7nKe-39" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
@@ -2389,7 +2386,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-40" parent="1" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="NETS" vertex="1">
-          <mxGeometry height="650" width="2690" x="1510" y="1680" as="geometry" />
+          <mxGeometry height="819" width="2690" x="1510" y="1680" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-41" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="bjeDOaYWsm6mgGnX7nKe-42" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-46" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -2418,20 +2415,41 @@
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-49" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="bjeDOaYWsm6mgGnX7nKe-48" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-44" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-80" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.0525" as="geometry">
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-80" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="gX1KQvRptr6SF1eOseij-8" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.6456" as="geometry">
             <Array as="points">
               <mxPoint x="1424" y="290" />
               <mxPoint x="1746" y="290" />
             </Array>
             <mxPoint x="1400" y="260" as="sourcePoint" />
-            <mxPoint x="1746" y="910" as="targetPoint" />
+            <mxPoint x="1746" y="540.2800000000002" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-81" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-80" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="d) Hardware defect&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;(e.g. Services are available but CRM&#39;s faults such as receipt printer for Deposit)&lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-weight: normal;&quot;&gt;)&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry relative="1" x="0.6471" y="-5" as="geometry">
-            <mxPoint x="19" y="-119" as="offset" />
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-81" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-80" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="d. Customer reported&amp;nbsp;&lt;div&gt;transaction discrepancies&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;(e..g service available, but unexpected partial transcation)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.859" y="-5" as="geometry">
+            <mxPoint x="12" y="-141" as="offset" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-10" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="gX1KQvRptr6SF1eOseij-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gX1KQvRptr6SF1eOseij-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-8" parent="bjeDOaYWsm6mgGnX7nKe-40" style="whiteSpace=wrap;html=1;" value="NETS can access EJ and review ticket status to trace" vertex="1">
+          <mxGeometry height="60" width="120" x="1685" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-9" parent="bjeDOaYWsm6mgGnX7nKe-40" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="able verify the discrepancies&amp;nbsp;&lt;div&gt;(e..g host failure)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="107" width="156" x="1881" y="518.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-38" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-40" source="gX1KQvRptr6SF1eOseij-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;" target="gX1KQvRptr6SF1eOseij-37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-25" parent="bjeDOaYWsm6mgGnX7nKe-40" style="whiteSpace=wrap;html=1;" value="NETS to acknowledge and agree to close." vertex="1">
+          <mxGeometry height="60" width="120" x="201" y="639" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-31" parent="bjeDOaYWsm6mgGnX7nKe-40" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Check with Shirley if T+3 business day for fund return bank / reconcilation is okay" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="639" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-37" parent="bjeDOaYWsm6mgGnX7nKe-40" style="whiteSpace=wrap;html=1;" value="NETS email/call back customr" vertex="1">
+          <mxGeometry height="60" width="120" x="201" y="303" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-53" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-32" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-42" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -2448,22 +2466,11 @@
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-79" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-78" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;b&gt;a. Service unavailable&lt;/b&gt;&lt;div&gt;(If Withdrawal/ Deposit / Balance enquiry are greyed)&lt;/div&gt;&lt;div&gt;or unexpectedly not working&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.6802" y="-5" as="geometry">
-            <mxPoint x="6" y="-268" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-87" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-84" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="bjeDOaYWsm6mgGnX7nKe-89" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="2933" y="2711" as="sourcePoint" />
-            <mxPoint x="2633.02" y="2843.51" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-88" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-87" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="T+5" vertex="1">
-          <mxGeometry relative="1" x="-0.2645" y="-1" as="geometry">
-            <mxPoint y="-1" as="offset" />
+            <mxPoint x="6" y="-409" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-54" parent="1" style="swimlane;swimlaneCorners=1;horizontal=0;whiteSpace=wrap;html=1;" value="Brink&#39;s" vertex="1">
-          <mxGeometry height="507" width="2690" x="1510" y="2376" as="geometry" />
+          <mxGeometry height="590" width="2690" x="1510" y="2547" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-55" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" value="">
           <mxGeometry relative="1" as="geometry">
@@ -2495,20 +2502,11 @@
             <mxPoint x="1640" y="370" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="gX1KQvRptr6SF1eOseij-4" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bjeDOaYWsm6mgGnX7nKe-73" value="">
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-62" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-63" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;strokeColor=#007FFF;" target="bjeDOaYWsm6mgGnX7nKe-67" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-61" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="NETS can access EJ and review ticket status to trace" vertex="1">
-          <mxGeometry height="60" width="120" x="1240" y="100" as="geometry" />
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-62" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-63" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-67" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-63" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;SLA for Brink&#39;s&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;&amp;nbsp;begins&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;(recovery within&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;4 hours)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-63" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;SLA for Brink&#39;s&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;&amp;nbsp;begins&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: nowrap; color: rgb(0, 127, 255);&quot;&gt;(recovery within&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: nowrap; color: rgb(0, 127, 255);&quot;&gt;4 hours)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="970" y="100" as="geometry" />
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-64" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rounded=0;whiteSpace=wrap;html=1;" value="Proceed to verify the retained cards handling" vertex="1">
-          <mxGeometry height="60" width="120" x="1690" y="145" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-65" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-66" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-71" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -2516,8 +2514,11 @@
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-66" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="&lt;span style=&quot;text-wrap-mode: nowrap;&quot;&gt;Proceed with retained&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-wrap-mode: nowrap;&quot;&gt;card / cash handling&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="1470" y="100" as="geometry" />
         </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-13" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;" target="gX1KQvRptr6SF1eOseij-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-67" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="Brink&#39;s to dispatch FLM and resolve within 4 hours" vertex="1">
-          <mxGeometry height="60" width="120" x="970" y="237.5" as="geometry" />
+          <mxGeometry height="60" width="120" x="785" y="100" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-69" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-70" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bjeDOaYWsm6mgGnX7nKe-72" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -2525,54 +2526,93 @@
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-70" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="settlement report reflects the uncollected cash" vertex="1">
           <mxGeometry height="80" width="147" x="1455" y="404" as="geometry" />
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-71" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
-          <mxGeometry height="80" width="80" x="1495" y="266" as="geometry" />
+        <mxCell id="gX1KQvRptr6SF1eOseij-16" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bjeDOaYWsm6mgGnX7nKe-70" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-18" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gX1KQvRptr6SF1eOseij-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-19" connectable="0" parent="gX1KQvRptr6SF1eOseij-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.0828" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-71" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Before card retrieval cut off ?" vertex="1">
+          <mxGeometry height="80" width="122.5" x="1467.5" y="234" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-72" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="refund /reversal in est. T+1" vertex="1">
           <mxGeometry height="60" width="120" x="1663" y="415" as="geometry" />
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-73" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="able verify the discrepancies&amp;nbsp;&lt;div&gt;(e..g host failure)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="107" width="156" x="1222" y="214" as="geometry" />
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-87" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-84" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="bjeDOaYWsm6mgGnX7nKe-89" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1423" y="335" as="sourcePoint" />
+            <mxPoint x="1123.02" y="467.5100000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-88" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-87" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="T+5" vertex="1">
+          <mxGeometry relative="1" x="-0.2645" y="-1" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-74" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="Your Transaction is not recorded" vertex="1">
-          <mxGeometry height="60" width="120" x="1300" y="437" as="geometry" />
-        </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-75" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-73" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.599;entryY=0.045;entryDx=0;entryDy=0;entryPerimeter=0;" target="bjeDOaYWsm6mgGnX7nKe-74" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="1310" y="380" />
-              <mxPoint x="1370" y="380" />
-            </Array>
-            <mxPoint x="1305.7600000000002" y="406.9599999999996" as="sourcePoint" />
-            <mxPoint x="1473" y="385" as="targetPoint" />
-          </mxGeometry>
+          <mxGeometry height="60" width="120" x="2479" y="335" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-84" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="Your transaction is recorded" vertex="1">
-          <mxGeometry height="60" width="120" x="1040" y="437" as="geometry" />
+          <mxGeometry height="60" width="120" x="2209" y="297" as="geometry" />
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-86" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="bjeDOaYWsm6mgGnX7nKe-73" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=default;" target="bjeDOaYWsm6mgGnX7nKe-84" value="">
-          <mxGeometry relative="1" x="-0.0247" as="geometry">
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-89" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="We will contact your Bank" vertex="1">
+          <mxGeometry height="60" width="120" x="2209" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-86" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=default;" target="bjeDOaYWsm6mgGnX7nKe-84" value="">
+          <mxGeometry relative="1" x="-0.0623" as="geometry">
             <Array as="points">
-              <mxPoint x="1310" y="380" />
-              <mxPoint x="1100" y="380" />
+              <mxPoint x="2469" y="150" />
+              <mxPoint x="2269" y="150" />
             </Array>
-            <mxPoint x="1225.0000000000005" y="404.88888899999984" as="sourcePoint" />
+            <mxPoint x="2469" y="-280" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-76" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="bjeDOaYWsm6mgGnX7nKe-61" value="">
-          <mxGeometry relative="1" x="0.0897" as="geometry">
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-75" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="bjeDOaYWsm6mgGnX7nKe-74" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0625" as="geometry">
             <Array as="points">
-              <mxPoint x="2935" y="1970" />
-              <mxPoint x="2810" y="1970" />
+              <mxPoint x="2469" y="150" />
+              <mxPoint x="2539" y="150" />
             </Array>
-            <mxPoint x="2934" y="1981" as="sourcePoint" />
-            <mxPoint x="2815" y="2590" as="targetPoint" />
+            <mxPoint x="2469" y="-280" as="sourcePoint" />
+            <mxPoint x="2642" y="155" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="bjeDOaYWsm6mgGnX7nKe-77" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-76" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="b. Customer reported&amp;nbsp;&lt;div&gt;transaction discrepancies&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;(e..g service available, but unexpected partial transcation)&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry relative="1" x="0.3179" y="1" as="geometry">
-            <mxPoint x="-6" y="-122" as="offset" />
+        <mxCell id="gX1KQvRptr6SF1eOseij-15" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="gX1KQvRptr6SF1eOseij-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gX1KQvRptr6SF1eOseij-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-11" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rounded=0;whiteSpace=wrap;html=1;" value="Severity 2&lt;div&gt;Brink&#39;s to dispatch SLM&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56.6" width="120" x="1237" y="103.40000000000009" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-30" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="gX1KQvRptr6SF1eOseij-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;" target="gX1KQvRptr6SF1eOseij-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-12" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;" value="Provide Report and Root cause analysis (RCA)&lt;div&gt;i) CCTV&lt;/div&gt;&lt;div&gt;ii) Shutter Jam&lt;/div&gt;&lt;div&gt;iii) Cassette fault&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="161" x="559" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-14" parent="bjeDOaYWsm6mgGnX7nKe-54" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#f8cecc;strokeColor=#b85450;" value="Check with Shirley if T+5 business days is sufficient to &#39;Repair&#39;&lt;div&gt;against fault&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1237" y="238.30000000000007" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-17" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Allow return of card or proposed to reissue card via bank" vertex="1">
+          <mxGeometry height="80" width="144.5" x="1669" y="234" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-34" edge="1" parent="bjeDOaYWsm6mgGnX7nKe-54" source="gX1KQvRptr6SF1eOseij-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;" target="gX1KQvRptr6SF1eOseij-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-36" connectable="0" parent="gX1KQvRptr6SF1eOseij-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.1032" y="1" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-29" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="requires transaction dispute?" vertex="1">
+          <mxGeometry height="80" width="80" x="385" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-22" parent="bjeDOaYWsm6mgGnX7nKe-54" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Update ticket" vertex="1">
+          <mxGeometry height="80" width="80" x="221" y="90" as="geometry" />
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-82" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="bjeDOaYWsm6mgGnX7nKe-66" value="">
           <mxGeometry height="50" relative="1" width="50" x="0.0909" as="geometry">
@@ -2586,8 +2626,34 @@
         </mxCell>
         <mxCell id="bjeDOaYWsm6mgGnX7nKe-83" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-82" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;c. Customer forgot to collect&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;card/cash&lt;/span&gt;&lt;/div&gt;&lt;div&gt;(fyi: 15 seconds and 30 seconds cash/card&amp;nbsp;&lt;/div&gt;&lt;div&gt;timeout)&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.496" y="4" as="geometry">
-            <mxPoint x="-5" y="-91" as="offset" />
+            <mxPoint x="-13" y="-187" as="offset" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-76" edge="1" parent="1" source="bjeDOaYWsm6mgGnX7nKe-47" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="gX1KQvRptr6SF1eOseij-11" value="">
+          <mxGeometry relative="1" x="-0.4333" as="geometry">
+            <Array as="points">
+              <mxPoint x="2935" y="1970" />
+              <mxPoint x="2810" y="1970" />
+            </Array>
+            <mxPoint x="2934" y="1981" as="sourcePoint" />
+            <mxPoint x="2810" y="2604.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bjeDOaYWsm6mgGnX7nKe-77" connectable="0" parent="bjeDOaYWsm6mgGnX7nKe-76" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="&lt;div&gt;b. Hardware defect&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;e.g. Services are available but CRM&#39;s faults such as &lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;receipt printer &lt;/span&gt;for Deposit)&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3147" y="1" as="geometry">
+            <mxPoint x="-6" y="70" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-32" edge="1" parent="1" source="gX1KQvRptr6SF1eOseij-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gX1KQvRptr6SF1eOseij-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-35" connectable="0" parent="gX1KQvRptr6SF1eOseij-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.1151" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gX1KQvRptr6SF1eOseij-26" edge="1" parent="1" source="gX1KQvRptr6SF1eOseij-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#007FFF;" target="gX1KQvRptr6SF1eOseij-25" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
